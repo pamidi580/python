@@ -1,0 +1,15 @@
+print("gopi")
+print(735359824983+84877359)
+print(748969575-48983457)
+print(878476439*986)
+print(9875993-75363)
+num1=87599
+num2=875236
+print(num1+num2)
+print(num1-num2)
+print(num1*num2)
+print(num1/num2)
+print(num1%num2)
+a=1
+b=7.0
+c="true"
